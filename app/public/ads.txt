@@ -2,7 +2,7 @@
 # Empowering advertisers and publishers through a new generation of
 # advertising technology. Contact us at demand@rev.iq
 
-# Last Updated: December 14, 2026
+# Last Updated: December 16, 2026
 
 ownerdomain=sixspins.com
 managerdomain=rev.iq
